@@ -1,0 +1,16 @@
+URL: https://www.adecco.com/es-us/puerto-rico
+Total divs: 178
+Possible cards found: 38
+Card 0: tag=DIV class=dropdown-button CountrySelector_nav-top-link-focus__0BNkA id=country-selectordbe64349-0141-452c-bc13-49eda1055b74-btn
+  text=language  -  PUERTO RICO (SPANISH) expand_more
+Card 1: tag=DIV class=dropdown-button text_uppercase link-header p1 flex link text-01 text-decoration id=3 servicios-btn-94f047cc-423e-4896-a77c-13039acc0b1f
+  text=3 SERVICES expand_more
+Card 2: tag=DIV class=dropdown-button  id=mobnav-dropdown5ce38070-2b4f-4d68-98db-9f9a6d2bb3ab-btn
+  text=menu
+Card 3: tag=DIV class=flex link bgNone px0 text-01 JobSearch_filterIcon__f51As id=
+  text=filter_alt FILTER (1)
+Card 4: tag=SECTION class=bg02 job-cards  id=
+  text=Receive instant notifications about new job opport
+Body contains "empleo": false
+Body contains "job": true
+

@@ -1,0 +1,9 @@
+URL: https://www.adecco.com/en-nz/jobs
+Cards found: 41
+Card 0: tag=DIV class=dropdown-button CountrySelector_nav-top-link-focus__0BNkA id=country-selector2ecbf970-7299-436a-8656-a5f4e93deac6-btn
+  text=language   NEW ZEALAND (ENGLISH) expand_more
+Card 1: tag=DIV class=dropdown-button text_uppercase link-header p1 flex link text-01 text-decoration id=job seekers-btn-9937ea63-450f-40ad-8c97-5492671134e4
+  text=JOB SEEKERS expand_more
+Card 2: tag=DIV class=dropdown-button text_uppercase link-header p1 flex link text-01 text-decoration id=employers-btn-31aae795-3dba-4c2e-8132-b394a35041db
+  text=EMPLOYERS expand_more
+

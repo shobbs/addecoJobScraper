@@ -1,0 +1,7 @@
+Found 10 cards
+---https://www.adecco.com/es-us/puerto-rico?jobId=us_en_99_762910_2513264---URL after click: https://www.adecco.com/es-us/puerto-rico?jobId=us_en_99_762910_2513264
+Apply element: tag=A href=https://candidate.adecco.com/application/job-description/US_EN_99_762910_2513264?queryState=eyJ0ZW5hbnRJZCI6IjEwMSIsImxhbmd1YWdlIjoiZXMtVVMiLCJ1c2VyRmxvdyI6InNhdmVGYXZvcml0ZUpvYl9wb3J0YWwifQ==&userConsent=QzAwMDE= text=favorite_border
+SAVE YOUR WORK ON THE CANDIDATE PO
+Detail sections found: 1
+Detail 0: class=static_jobdetailpage_url text=VISIT THE PAGE WITH THE DETAILS OF THE JOB OFFER.
+

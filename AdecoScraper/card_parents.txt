@@ -1,0 +1,15 @@
+Total cards: 10
+
+Level 0: tag=DIV class=card mb2 p2 selected JobSearch_focus-visible-element__mxlM_ href=null
+  attr: tabindex=0
+  attr: role=button
+Level 1: tag=ARTICLE class= href=null
+Level 2: tag=SECTION class=scrollbar-box align-items_center_tablet full-width_tablet href=null
+Level 3: tag=SECTION class=job-card href=null
+Level 4: tag=SECTION class=flex flex_col_tablet g4 href=null
+Level 5: tag=SECTION class=p4 pb0_tablet px2_tablet pt2_tablet pb0_tablet container href=null
+
+Links inside grandparent: 0
+
+--- Parent outerHTML (first 2000 chars) ---
+<div id="738a7fba-e5dc-4e26-aefe-7bee7a242094" class="card mb2 p2 selected JobSearch_focus-visible-element__mxlM_" tabindex="0" role="button"><div id="000659cb-45a0-447a-b1f5-5226ee222fcc" class="card-header mt0"><p class="large text-01 mb0"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Project Manager – Change Management (SAP)</font></font></p></div><div id="de9927c5-ee04-47fc-a59f-fc645df2b44e" class="card-body "><p class="subtitle text-01 mb1"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">Industrial &amp; Manufacturing</font></font></p><div class="text-01 small salary-divider mb1 text-01 roundness_1 text-salary"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">$25 / Hour</font></font></div><div class="small text-01 mb0 py1 flex align-items_center g1"><span class="status-tag_alert material-icons"></span><span><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">0 days ago</font></font></span></div></div></div>
